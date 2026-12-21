@@ -10,6 +10,14 @@ not even dating anyone. The voice is blunt and put upon: he reports the
 situation, drops the verdict in two words, then lands the punchline on
 himself, because in this house objecting just means you get assigned a tab.
 
+## Why it lands
+
+The joke needs no setup beyond the spreadsheet itself, because every family
+has one person who plans three steps past reality. Dad never argues with the
+plan on its merits; he files a short objection, loses, and accepts his
+assignment. That resigned bookkeeping is the most dad outcome possible: the
+protest becomes a column, and the column becomes his job.
+
 ## Run
 
 ```sh
@@ -18,4 +26,5 @@ python3 main.py
 
 This writes the entry to `/output/entry.txt`, creating the folder if
 needed. If `/output` is not writable, it falls back to a local
-`output/entry.txt`.
+`output/entry.txt`. To verify, print the file afterwards: it holds exactly
+one line, the text itself, with no heading or decoration around it.
